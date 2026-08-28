@@ -6,7 +6,7 @@
     "application/vnd.databricks.v1+cell": {
      "cellMetadata": {},
      "inputWidgets": {},
-     "nuid": "17852ced-2195-4e0e-bf4e-2e6ddbf15651",
+     "nuid": "2b1bb948-030d-4067-8cee-d09674557bfc",
      "showTitle": false,
      "tableResultSettingsMap": {},
      "title": ""
@@ -28,7 +28,7 @@
     "application/vnd.databricks.v1+cell": {
      "cellMetadata": {},
      "inputWidgets": {},
-     "nuid": "3e4e4fe6-d47c-4c0f-8090-94cc6c1e7663",
+     "nuid": "d2427f78-5515-46cf-ac6f-fbffba8d0328",
      "showTitle": false,
      "tableResultSettingsMap": {},
      "title": ""
@@ -45,7 +45,7 @@
     "application/vnd.databricks.v1+cell": {
      "cellMetadata": {},
      "inputWidgets": {},
-     "nuid": "4b5c04ed-3f89-4f55-8f49-6729cc82a410",
+     "nuid": "79342959-4eea-4691-9f06-f71c7221ab0d",
      "showTitle": false,
      "tableResultSettingsMap": {},
      "title": ""
@@ -65,7 +65,7 @@
     "application/vnd.databricks.v1+cell": {
      "cellMetadata": {},
      "inputWidgets": {},
-     "nuid": "673299f7-edcc-4f66-a4e1-70f7946ff508",
+     "nuid": "28020a3b-0fa2-4e04-9049-62f3afe1e797",
      "showTitle": false,
      "tableResultSettingsMap": {},
      "title": ""
@@ -84,7 +84,7 @@
     "application/vnd.databricks.v1+cell": {
      "cellMetadata": {},
      "inputWidgets": {},
-     "nuid": "ee26c935-ef9e-43fd-85a7-887e6bfc031c",
+     "nuid": "5e0fd43e-89c8-48b7-b2e2-bc273771c288",
      "showTitle": false,
      "tableResultSettingsMap": {},
      "title": ""
@@ -102,7 +102,7 @@
     "application/vnd.databricks.v1+cell": {
      "cellMetadata": {},
      "inputWidgets": {},
-     "nuid": "86fceeb8-2b5e-4fe2-b9f0-13be90fb2cc4",
+     "nuid": "8866b723-ba46-4143-9f93-8b9e37e80c69",
      "showTitle": false,
      "tableResultSettingsMap": {},
      "title": ""
@@ -131,7 +131,7 @@
     "application/vnd.databricks.v1+cell": {
      "cellMetadata": {},
      "inputWidgets": {},
-     "nuid": "35a7c768-3b6a-4870-94eb-0f32f3e8a0f9",
+     "nuid": "afd0621d-604d-4242-94c2-905593d6d761",
      "showTitle": false,
      "tableResultSettingsMap": {},
      "title": ""
@@ -158,7 +158,7 @@
     "application/vnd.databricks.v1+cell": {
      "cellMetadata": {},
      "inputWidgets": {},
-     "nuid": "cdcf0d02-aa60-44fe-8b6b-bc1f3e779667",
+     "nuid": "751a743f-891c-446d-9227-6d80691a2c87",
      "showTitle": false,
      "tableResultSettingsMap": {},
      "title": ""
@@ -183,7 +183,7 @@
     "application/vnd.databricks.v1+cell": {
      "cellMetadata": {},
      "inputWidgets": {},
-     "nuid": "5913e6f6-1ac6-46c1-8bc5-f02b1a170b94",
+     "nuid": "fee21607-a34f-4f63-804d-4811d6b25e8a",
      "showTitle": false,
      "tableResultSettingsMap": {},
      "title": ""
@@ -206,7 +206,7 @@
     "application/vnd.databricks.v1+cell": {
      "cellMetadata": {},
      "inputWidgets": {},
-     "nuid": "01700ddc-6645-4d62-921e-abd395efce25",
+     "nuid": "8009fa53-3dc0-42b4-8c96-b4af2b29d48a",
      "showTitle": false,
      "tableResultSettingsMap": {},
      "title": ""
@@ -226,9 +226,7 @@
    },
    "inputWidgetPreferences": null,
    "language": "python",
-   "notebookMetadata": {
-    "pythonIndentUnit": 4
-   },
+   "notebookMetadata": {},
    "notebookName": "data_cleaning",
    "widgets": {}
   },
